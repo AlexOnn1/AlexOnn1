@@ -1,136 +1,42 @@
-<!-- Perfil de Alexsander Albino • AlexOnn1 -->
-<p align="center">
-  <a href="https://alexon.dev">
-    <img src="./assets/alexon-header.svg" width="100%" alt="AlexOn — Front-End Developer. Interfaces com personalidade. Código com propósito." />
-  </a>
+<a href="https://alexon.dev/"><img src="./assets/alexon-header.svg" width="100%" alt="AlexOn · Interfaces, dados e automação" /></a>
+
+# AlexOn Dev
+
+Desenvolvo **interfaces em React e TypeScript** para quem acompanha vendas, confere contratos e prepara orçamentos. Por trás dessas telas, uso **Node.js, SQL e n8n** para integrar sistemas e automatizar tarefas do comercial. Fora do trabalho, também escrevo código para resolver a velha discussão de quem escolhe os times do futebol.
+
+<p>
+  <a href="https://alexon.dev/"><img height="30" alt="Abrir portfólio" src="https://img.shields.io/badge/Portf%C3%B3lio_%E2%86%97-176143?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZGVmZmM3IiBzdHJva2Utd2lkdGg9IjIiPjxyZWN0IHg9IjIiIHk9IjQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxNiIgcng9IjMiLz48cGF0aCBkPSJNMiA5aDIwIi8%2BPC9zdmc%2B" /></a>
+  <a href="https://github.com/AlexOnn1?tab=repositories"><img height="30" alt="Explorar repositórios públicos" src="https://img.shields.io/badge/Reposit%C3%B3rios-234051?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
+  <a href="https://alexon.dev/#contact"><img height="30" alt="Contato pelo portfólio" src="https://img.shields.io/badge/Contato_%E2%86%97-273630?style=for-the-badge" /></a>
 </p>
 
-<h1 align="center">Olá, eu sou o Alexsander Albino 👋</h1>
-<p align="center">
-  <strong>Desenvolvedor Front-End · Web &amp; Mobile</strong><br />
-  De Maceió, AL, para a próxima ideia que merece sair do papel.
-</p>
+## Monitor de Vendas da Soluthi
 
-<p align="center">
-  <a href="https://alexon.dev"><strong>Portfólio ↗</strong></a>
-  &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/alexsander-albino-dev">LinkedIn</a>
-  &nbsp; / &nbsp;
-  <a href="mailto:alexsander.santos.contato@gmail.com">Vamos conversar</a>
-</p>
+Quanto falta para cada loja bater a meta? Mantido o ritmo de hoje, onde ela chega no fim do mês? Desenvolvi um painel em **React, TypeScript e Recharts** que reúne vendas, metas e projeções em uma tela para a TV do comercial.
 
----
+[Explorar o estudo de caso e as telas de demonstração ↗](https://alexon.dev/#projects)
 
-### Uma boa interface começa entendendo quem vai usar.
+## Mais projetos
 
-Sou estudante de **Ciência da Computação** e desenvolvedor com foco em **React, TypeScript e experiência do usuário**. Gosto de transformar ideias em interfaces que fazem sentido na prática: organizar uma partida, montar um pedido ou apresentar o trabalho de alguém.
+| Projeto | O que construí |
+| --- | --- |
+| **[Alta Performance Mudanças](https://alta-performance-proposta.vercel.app/)** | Protótipo de orçamento. O cliente lista os móveis por cômodo, marca o que precisa de desmontagem e gera a ficha que a equipe recebe. Formulário em **React** integrado a uma aplicação **Angular**. [Ver código ↗](https://github.com/AlexOnn1/alta-performance-proposta) |
+| **[Grafitex 3D](https://grafitex-lab.vercel.app/)** | Catálogo de impressão 3D em **React**. No protótipo, dá para filtrar os modelos, escolher cores, salvar favoritos e montar um pedido de orçamento. |
+| **[Bora Rachar!](https://bora-rachar-eight.vercel.app/)** | Liderei o front-end deste projeto acadêmico em **React Native e Expo**. O app distribui os jogadores por nível e, quando a bola rola, acompanha o placar e o tempo da partida. [Ver código ↗](https://github.com/AlexOnn1/Bora-Rachar) |
 
-Minha trajetória também passa pelo ensino de programação. Explicar conceitos, ouvir dúvidas e acompanhar o aprendizado faz parte de como penso sobre tecnologia: clareza importa tanto na tela quanto no código.
+## Atividade no GitHub
 
-**[Conheça meu portfólio em Alexon.dev →](https://alexon.dev)**
-
-## Projetos selecionados
-
-Uma seleção do que venho construindo, dos desafios de produto às decisões de implementação.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🍕 Fatia$
-**O rodízio virou uma experiência multiplayer.**
-
-Calculadora de custo por fatia com salas para amigos, ranking ao vivo e pódio compartilhável.
-
-**No código:** sincronização com Firebase Realtime Database e alternativa local com BroadcastChannel + localStorage.
-
-`React` `TypeScript` `Firebase` `CSS Modules`
-
-<a href="https://fatias.vercel.app"><strong>Experimentar ↗</strong></a> · <a href="https://github.com/AlexOnn1/fatia-">Ver código</a>
-
-</td>
-<td width="50%" valign="top">
-
-### ⚽ Bora Rachar
-**Menos discussão nos times. Mais bola em campo.**
-
-Aplicativo para cadastrar jogadores, distribuir times por nível e acompanhar placar e cronômetro.
-
-**Minha contribuição:** front-end e liderança técnica no projeto acadêmico em equipe. Sorteio com Snake Draft e persistência local com AsyncStorage.
-
-`React Native` `Expo` `TypeScript`
-
-<a href="https://bora-rachar-seven.vercel.app"><strong>Experimentar ↗</strong></a> · <a href="https://github.com/AlexOnn1/Bora-Rachar">Ver código</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🦁 O Leãozinho
-**Do cardápio ao pedido em um só fluxo.**
-
-Protótipo de plataforma para lanchonete com categorias, controle de quantidade, carrinho lateral e finalização pelo WhatsApp.
-
-**No código:** estado do carrinho com Context + useReducer, componentes reutilizáveis e estilos isolados.
-
-`React` `TypeScript` `Vite` `CSS Modules`
-
-<a href="https://github.com/AlexOnn1/leaozinho-prototipo-app"><strong>Explorar o projeto →</strong></a>
-
-</td>
-<td width="50%" valign="top">
-
-### ✦ SIEG
-**Um palco digital para quem trabalha com movimento.**
-
-Portfólio para um motion designer, com galeria de trabalhos, estudos e páginas de projetos com vídeos.
-
-**No código:** HTML semântico, layouts responsivos e organização de conteúdo para apresentar a identidade e o trabalho do cliente.
-
-`HTML` `CSS` `Vimeo`
-
-<a href="https://siegvfx.com"><strong>Visitar site ↗</strong></a> · <a href="https://github.com/AlexOnn1/Sieg">Ver código</a>
-
-</td>
-</tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AlexOnn1&amp;theme=github_dark&amp;name=AlexOn" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AlexOnn1&amp;theme=github&amp;name=AlexOn" width="100%" alt="Gráfico das minhas contribuições no último ano e total de repositórios públicos" />
+</picture>
 
 <details>
-<summary><strong>Mais um projeto para explorar: Sistema de Vendas em Python</strong></summary>
+<summary>Ver linguagens por número de repositórios</summary>
 
-<br />
-
-Simulação de compra com carrinho, limite de estoque e parcelamento com cálculo de juros. Um projeto de estudo para conectar lógica de negócio, estado de sessão e interface com **Python + Streamlit**.
-
-[Explorar o repositório →](https://github.com/AlexOnn1/Sistema-de-vendas)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AlexOnn1&amp;theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AlexOnn1&amp;theme=github" width="360" alt="Linguagens mais frequentes nos meus repositórios públicos, por quantidade de repositórios" />
+</picture>
 
 </details>
-
-## Minha caixa de ferramentas
-
-| Onde atuo | Tecnologias e práticas |
-| :--- | :--- |
-| **Interfaces web** | React · TypeScript · JavaScript · HTML · CSS · CSS Modules · Sass · Tailwind CSS |
-| **Experiências mobile** | React Native · Expo · Expo Router · AsyncStorage |
-| **Estado e integração** | Context API · useReducer · Firebase Realtime Database |
-| **Do design à entrega** | Figma · Git · GitHub · Vite · Layouts responsivos |
-| **Além do front-end** | Python · Streamlit · PHP |
-
-## O que conecta meus projetos
-
-- **Uso real como ponto de partida.** Cada interface nasce de uma situação concreta.
-- **Detalhes que ajudam a navegar.** Hierarquia visual, feedback de ações e fluxos claros.
-- **Código que permite evoluir.** Componentes reutilizáveis, tipagem e responsabilidades organizadas.
-
----
-
-<p align="center">
-  <strong>Tem uma ideia que merece uma boa interface?</strong><br />
-  Vamos transformar a próxima em projeto.
-</p>
-<p align="center">
-  <a href="https://alexon.dev"><strong>Alexon.dev ↗</strong></a>
-  &nbsp; · &nbsp;
-  <a href="mailto:alexsander.santos.contato@gmail.com">alexsander.santos.contato@gmail.com</a>
-</p>
